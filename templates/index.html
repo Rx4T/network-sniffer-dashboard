@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>💻 CYBERSECURITY DASHBOARD</h1>
+
+<div class="controls">
+    <button onclick="setFilter('')">ALL</button>
+    <button onclick="setFilter('TCP')">TCP</button>
+    <button onclick="setFilter('UDP')">UDP</button>
+    <button onclick="setFilter('ICMP')">ICMP</button>
+</div>
+
+<div class="log-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Source</th>
+                <th>Destination</th>
+                <th>Protocol</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="logs"></tbody>
+    </table>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

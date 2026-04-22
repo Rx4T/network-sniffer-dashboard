@@ -1,0 +1,45 @@
+body {
+    background: black;
+    color: #00ff00;
+    font-family: monospace;
+    text-align: center;
+}
+
+h1 {
+    text-shadow: 0 0 10px #00ff00;
+}
+
+.controls button {
+    margin: 5px;
+    padding: 10px;
+    background: black;
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #00ff00;
+    color: black;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #00ff00;
+    padding: 8px;
+}
+
+.log-container {
+    height: 400px;
+    overflow-y: scroll;
+    border: 1px solid #00ff00;
+}
+
+.alert {
+    color: red;
+}
